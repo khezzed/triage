@@ -14,7 +14,7 @@ interface IncidentProof {
 const DEFAULT_CONTRACT = {
   network: "GenLayer StudioNet",
   rpcUrl: "https://studio.genlayer.com/api",
-  contractAddress: "Pending StudioNet Deployment",
+  contractAddress: "0xAdEb18a6db08e34EE9ba15Ff64D2Fb46da71feA5",
   serviceId: "svc-1",
   serviceTitle: "Core RPC Gateway SLA",
   reserveWei: 1000,

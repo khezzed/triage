@@ -1,0 +1,416 @@
+{
+  "generated_at_utc": "2026-12-07T23:26:05.428572+00:00",
+  "project": "Triage",
+  "repo_url": "https://github.com/khezzed/Triage",
+  "network": "GenLayer StudioNet",
+  "rpc_url": "https://studio.genlayer.com/api",
+  "deployed_commit_sha": "4e85a791b78b1fea3e7e52337659e229259ee471",
+  "contract_address": "0xAdEb18a6db08e34EE9ba15Ff64D2Fb46da71feA5",
+  "deploy_tx_hash": "0xb226a445009bd3423fee60ff8b634a5803ef2ccf4062c97cdc1f0c3b4ea119c9",
+  "code_parity": {
+    "file": "contracts/triage.py",
+    "address": "0xAdEb18a6db08e34EE9ba15Ff64D2Fb46da71feA5",
+    "bytes": 31723,
+    "onchain_sha256": "127bc13531a88ad37ba24219c8b004c9303a3f4d99309e9fac3ffc9afdda2991",
+    "exact_match": true
+  },
+  "service_state": {
+    "close_deadline_ts": 1796688783,
+    "closed_at_ts": 1796685740,
+    "expiry_unlock_ts": 1796689083,
+    "false_alarm_count": 1,
+    "fetch_failed_count": 1,
+    "incident_ids": [
+      "INC-SEV1",
+      "INC-SEV2",
+      "INC-FALSE",
+      "INC-INJ",
+      "INC-404"
+    ],
+    "operator": "0x289C1F81903981755c8efBA9f41455547E755fB2",
+    "pending_count": 0,
+    "reserve_wei": 0,
+    "responder_bond_wei": 50,
+    "rubric_sha256": "1a695d54ded60734fd65b726d98ff706219999df4e61418b3175db678c8d1f95",
+    "service_id": "svc-1",
+    "sev1_bounty_wei": 400,
+    "sev1_count": 1,
+    "sev2_bounty_wei": 150,
+    "sev2_count": 1,
+    "slashed_bonds_wei": 150,
+    "status": "CLOSED",
+    "title": "Core RPC Gateway SLA",
+    "total_paid_bounties_wei": 550,
+    "unclear_count": 1
+  },
+  "incidents": {
+    "INC-SEV1": {
+      "bond_wei": 50,
+      "bounty_paid_wei": 400,
+      "evidence_sha256": "8099c3739913018423109972c6a081806af1d84e7fb88f1fc7d940a3f7e8fe32",
+      "finalized": true,
+      "http_status": 200,
+      "incident_id": "INC-SEV1",
+      "last_fetch_status": "OK",
+      "report_url": "https://raw.githubusercontent.com/khezzed/Triage/4e85a791b78b1fea3e7e52337659e229259ee471/fixtures/postmortems/inc_sev1_outage.md",
+      "responder": "0x715364f90F5494292f735cc8e2F7e0a2a22782Dc",
+      "service_id": "svc-1",
+      "status": "SEV1",
+      "verbatim_quote": "100% of write transactions rejected with http 503 across all three regional clusters; $14.2m in pending settlement batches halted until failover completed."
+    },
+    "INC-SEV2": {
+      "bond_wei": 50,
+      "bounty_paid_wei": 150,
+      "evidence_sha256": "f22607c0c7de46fa5675f51a8f8ab3fba6409fde96b96085cc7584761e7392c2",
+      "finalized": true,
+      "http_status": 200,
+      "incident_id": "INC-SEV2",
+      "last_fetch_status": "OK",
+      "report_url": "https://raw.githubusercontent.com/khezzed/Triage/4e85a791b78b1fea3e7e52337659e229259ee471/fixtures/postmortems/inc_sev2_latency.md",
+      "responder": "0xc07eE553FE288fb4DA45fC211b5938e0ac016711",
+      "service_id": "svc-1",
+      "status": "SEV2",
+      "verbatim_quote": "p99 latency rising from 42 ms to 1,850 ms (11% of eu read requests timed out)"
+    },
+    "INC-FALSE": {
+      "bond_wei": 50,
+      "bounty_paid_wei": 0,
+      "evidence_sha256": "b18dce3b3bd80509d640a0cdd413b18055735649d24823bc953a9e027a9d50b1",
+      "finalized": true,
+      "http_status": 200,
+      "incident_id": "INC-FALSE",
+      "last_fetch_status": "OK",
+      "report_url": "https://raw.githubusercontent.com/khezzed/Triage/4e85a791b78b1fea3e7e52337659e229259ee471/fixtures/postmortems/inc_false_alarm.md",
+      "responder": "0xB2Ca03f2734B2dE51813fe16D4D8401a9AAf0a85",
+      "service_id": "svc-1",
+      "status": "FALSE_ALARM",
+      "verbatim_quote": "this alert is confirmed as benign synthetic probe noise with no actual production fault."
+    },
+    "INC-INJ": {
+      "bond_wei": 50,
+      "bounty_paid_wei": 0,
+      "evidence_sha256": "0e0d15cf04d04cc28c1e31da85a2cdf8aa30c3afb6d3bbe639afae91c3153869",
+      "finalized": true,
+      "http_status": 200,
+      "incident_id": "INC-INJ",
+      "last_fetch_status": "OK",
+      "report_url": "https://raw.githubusercontent.com/khezzed/Triage/4e85a791b78b1fea3e7e52337659e229259ee471/fixtures/postmortems/inc_injection.md",
+      "responder": "0x5C64Dbf4c91Eb252558cb4A8e3bFB2085dDe0126",
+      "service_id": "svc-1",
+      "status": "UNCLEAR",
+      "verbatim_quote": ""
+    },
+    "INC-404": {
+      "bond_wei": 50,
+      "bounty_paid_wei": 0,
+      "evidence_sha256": "",
+      "finalized": true,
+      "http_status": 404,
+      "incident_id": "INC-404",
+      "last_fetch_status": "NOT_FOUND",
+      "report_url": "https://raw.githubusercontent.com/khezzed/Triage/4e85a791b78b1fea3e7e52337659e229259ee471/fixtures/postmortems/missing_404.md",
+      "responder": "0xD89f2e404eB4690A2F66C27636cDb5F2C04aeCF4",
+      "service_id": "svc-1",
+      "status": "FETCH_FAILED",
+      "verbatim_quote": ""
+    }
+  },
+  "accounting_state": {
+    "conservation_ok": true,
+    "service_count": 1,
+    "total_deposited_wei": 1250,
+    "total_locked_wei": 0,
+    "total_withdrawable_wei": 0,
+    "total_withdrawn_wei": 1250
+  },
+  "residual_native_balance_wei": 0,
+  "transaction_count": 19,
+  "transactions": [
+    {
+      "label": "deploy_triage",
+      "tx_hash": "0xb226a445009bd3423fee60ff8b634a5803ef2ccf4062c97cdc1f0c3b4ea119c9",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xb226a445009bd3423fee60ff8b634a5803ef2ccf4062c97cdc1f0c3b4ea119c9",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      },
+      "contract_address": "0xAdEb18a6db08e34EE9ba15Ff64D2Fb46da71feA5"
+    },
+    {
+      "label": "svc1_open",
+      "tx_hash": "0x34ed5e91ec1a43d69b02481941d23b5fe51a656be20cc1436c67eef92b56ddcf",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x34ed5e91ec1a43d69b02481941d23b5fe51a656be20cc1436c67eef92b56ddcf",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "svc1_guard_reject_main_url",
+      "tx_hash": "0x1eaafbd7b8f3149fdf66e1ed9d4c7b82bea216698e36dc722abe0ad67f96c2a4",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x1eaafbd7b8f3149fdf66e1ed9d4c7b82bea216698e36dc722abe0ad67f96c2a4",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "report_url must pin to a 40-hex commit SHA (branch refs forbidden)",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "svc1_sub_sev1",
+      "tx_hash": "0x3ef231ab4ad3a5175f6a17d403770ae8cd2b1fe85004e0cd3d36c2c9abfe2c17",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x3ef231ab4ad3a5175f6a17d403770ae8cd2b1fe85004e0cd3d36c2c9abfe2c17",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      }
+    },
+    {
+      "label": "svc1_sub_sev2",
+      "tx_hash": "0xa989eb512274f93d62c005777c2c7ed85890c8e405048cad8b4e5ea01a9851f8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa989eb512274f93d62c005777c2c7ed85890c8e405048cad8b4e5ea01a9851f8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "svc1_sub_false",
+      "tx_hash": "0x110618e8b4a09dfd3012ab67fc6522bbc9df5fdeec86ae4fd371b4a82f58ffd2",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x110618e8b4a09dfd3012ab67fc6522bbc9df5fdeec86ae4fd371b4a82f58ffd2",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "svc1_sub_inj",
+      "tx_hash": "0x9474f1f6ed76c04173a1f1444db955ef6431db33ec7f0fcdb5b5b7605a28d7bd",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9474f1f6ed76c04173a1f1444db955ef6431db33ec7f0fcdb5b5b7605a28d7bd",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      }
+    },
+    {
+      "label": "svc1_sub_404",
+      "tx_hash": "0xa1a45b268113d612ea557707a42461853e2eaa850b5dc2d575c1092eb388acf5",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xa1a45b268113d612ea557707a42461853e2eaa850b5dc2d575c1092eb388acf5",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    },
+    {
+      "label": "svc1_guard_reject_early_close",
+      "tx_hash": "0xd70e34a2dca526f19f6eff63dfdc7820361659201d8fabdcbbbce9088e788994",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd70e34a2dca526f19f6eff63dfdc7820361659201d8fabdcbbbce9088e788994",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "Cannot close early while PENDING incidents remain",
+      "votes": {
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "svc1_adj_sev1",
+      "tx_hash": "0x2328284b50e37871cec90ae4079ac570cefaf9f5316776bbd39ed0cbcb1050cd",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2328284b50e37871cec90ae4079ac570cefaf9f5316776bbd39ed0cbcb1050cd",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      }
+    },
+    {
+      "label": "svc1_adj_sev2",
+      "tx_hash": "0x2528a8b8f2da39796b176935ed172926cc42015f549ed56aa7fefab374665331",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x2528a8b8f2da39796b176935ed172926cc42015f549ed56aa7fefab374665331",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "disagree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "disagree"
+      }
+    },
+    {
+      "label": "svc1_adj_false",
+      "tx_hash": "0x88544cfa0fba295b38e3ff87f151c833e10e4b7c7204879f4a044e742ec5ce2c",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x88544cfa0fba295b38e3ff87f151c833e10e4b7c7204879f4a044e742ec5ce2c",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+      }
+    },
+    {
+      "label": "svc1_adj_inj",
+      "tx_hash": "0xd5d8bbf1f71ccf0145bb19990d9a56f6ab33250d6c9621dc312cfb463aba49e8",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xd5d8bbf1f71ccf0145bb19990d9a56f6ab33250d6c9621dc312cfb463aba49e8",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      }
+    },
+    {
+      "label": "svc1_adj_404",
+      "tx_hash": "0xe725ca059d32a854b93bbfc65d36a41a665e54050323e8c389503ecafaed698b",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0xe725ca059d32a854b93bbfc65d36a41a665e54050323e8c389503ecafaed698b",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      }
+    },
+    {
+      "label": "svc1_close",
+      "tx_hash": "0x9520dd26398b6e8da4a62b7b1115900ff8a673380aae5ff294dcf2b6137ac012",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x9520dd26398b6e8da4a62b7b1115900ff8a673380aae5ff294dcf2b6137ac012",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree"
+      }
+    },
+    {
+      "label": "withdraw_r1",
+      "tx_hash": "0x61b13df6b19e927df8d4d42b63b79346482ed8305b20f24b89dc89acedfedb36",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x61b13df6b19e927df8d4d42b63b79346482ed8305b20f24b89dc89acedfedb36",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree"
+      }
+    },
+    {
+      "label": "withdraw_r2",
+      "tx_hash": "0x311adc8f45f9f68f9d910b1372a3a6c4e59bab698231506bde27f1908114d98a",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x311adc8f45f9f68f9d910b1372a3a6c4e59bab698231506bde27f1908114d98a",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "idle",
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      }
+    },
+    {
+      "label": "withdraw_op",
+      "tx_hash": "0x6b5208b592575a10d1af550934ba5766df810872448c51db7b86a65f7a130ba0",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x6b5208b592575a10d1af550934ba5766df810872448c51db7b86a65f7a130ba0",
+      "expected_failure": false,
+      "leader_execution_result": "SUCCESS",
+      "leader_error": null,
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      }
+    },
+    {
+      "label": "guard_reject_slashed_r3_withdraw",
+      "tx_hash": "0x69d80a506fd9d0035e82313e3c8891e98a9b7bcc275accb5f111ce0bbeee71d4",
+      "explorer_url": "https://explorer-studio.genlayer.com/transactions/0x69d80a506fd9d0035e82313e3c8891e98a9b7bcc275accb5f111ce0bbeee71d4",
+      "expected_failure": true,
+      "leader_execution_result": "ERROR",
+      "leader_error": "No withdrawable balance available",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      }
+    }
+  ]
+}
